@@ -40,3 +40,9 @@ type ConnectedPasswordGroupProps = {
   label: string
   name: string
 }
+
+const ConnectedPasswordGroup: React.FC<ConnectedPasswordGroupProps> = ({
+  label,
+  name,
+}) => {
+  const [field, meta] = useField(name)
