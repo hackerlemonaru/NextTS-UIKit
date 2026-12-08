@@ -24,3 +24,6 @@ const LoadingIndicator: React.FC<LoaderIndicatorProps> = ({
 
 export default LoadingIndicator
 
+LoadingIndicator.defaultProps = {
+  width: '50px',
+}
