@@ -46,3 +46,8 @@ const ConnectedPasswordGroup: React.FC<ConnectedPasswordGroupProps> = ({
   name,
 }) => {
   const [field, meta] = useField(name)
+
+  return <div>{label}</div>
+}
+
+export default ConnectedPasswordGroup
