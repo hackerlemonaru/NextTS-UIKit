@@ -9,3 +9,9 @@ type LoaderIndicatorProps = {
 const LoadingIndicator: React.FC<LoaderIndicatorProps> = ({
   width,
 }) => {
+  const options = {
+    animationData: LoaderJSON,
+    loop: true,
+    autoplay: true,
+    style: {
+      width,
