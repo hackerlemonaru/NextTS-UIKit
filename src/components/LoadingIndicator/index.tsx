@@ -15,3 +15,12 @@ const LoadingIndicator: React.FC<LoaderIndicatorProps> = ({
     autoplay: true,
     style: {
       width,
+    },
+  }
+
+  const { View } = useLottie(options)
+  return <Box>{View}</Box>
+}
+
+export default LoadingIndicator
+
