@@ -16,3 +16,11 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
     data
   })
   console.log(columns)
+
+  const {
+    getTableBodyProps,
+    getTableProps,
+    rows,
+    prepareRow,
+    headerGroups
+  } = tableInstance
