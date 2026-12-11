@@ -35,3 +35,12 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
             // Apply the header row props
             <tr {...headerGroup.getHeaderGroupProps()}>
               {
+                // Loop over the headers in each row
+                headerGroup.headers.map((column) => (
+                  // Apply the header cell props
+                  <th {...column.getHeaderProps()}>
+                    {
+                      // Render the header
+                      column.render('Header')
+                    }
+                  </th>
