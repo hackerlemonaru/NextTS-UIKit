@@ -9,3 +9,10 @@ type TableProps = {
 
 const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
   const columns = React.useMemo(() => COLUMNS, [])
+  const data = React.useMemo(() => DATA, [])
+
+  const tableInstance = useTable({
+    columns,
+    data
+  })
+  console.log(columns)
