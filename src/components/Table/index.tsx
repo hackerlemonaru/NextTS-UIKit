@@ -69,3 +69,8 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
                         // Render the cell contents
                         cell.render('Cell')
                       }
+                    </td>
+                  ))
+                }
+              </tr>
+            )
