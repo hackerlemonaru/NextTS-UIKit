@@ -44,3 +44,15 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
                       column.render('Header')
                     }
                   </th>
+                ))
+              }
+            </tr>
+          ))
+        }
+      </thead>
+      {/* Apply the table body props */}
+      <tbody {...getTableBodyProps()}>
+        {
+          // Loop over the table rows
+          rows.map((row) => {
+            // Prepare the row for display
