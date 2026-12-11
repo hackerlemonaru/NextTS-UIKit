@@ -24,3 +24,14 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
     prepareRow,
     headerGroups
   } = tableInstance
+
+  return (
+    // apply the table props
+    <table {...getTableProps()}>
+      <thead>
+        {
+          // Loop over the header rows
+          headerGroups.map((headerGroup) => (
+            // Apply the header row props
+            <tr {...headerGroup.getHeaderGroupProps()}>
+              {
