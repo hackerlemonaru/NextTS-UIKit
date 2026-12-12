@@ -23,3 +23,7 @@ export const sampleColumns: Array<Column<IUser>> = [
     accessor: 'country'
   },
   {
+    Header: 'Phone',
+    accessor: 'phone'
+  }
+]
