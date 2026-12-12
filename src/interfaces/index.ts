@@ -13,3 +13,4 @@ export interface IUser {
   age: number
   country: string
   phone: string
+}
