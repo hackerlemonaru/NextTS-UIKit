@@ -16,3 +16,6 @@ export default BodyText
 
 BodyText.defaultProps = {
   fontSize: 1,
+  color: 'text',
+  fontWeight: 'normal',
+}
