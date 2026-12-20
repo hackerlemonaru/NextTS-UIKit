@@ -16,3 +16,14 @@ import {
 
 export type StyledInputProps = SpaceProps &
   ColorProps &
+  BorderWidthProps &
+  BorderColorProps &
+  BorderRadiusProps
+
+export const StyledInput = styled.input<StyledInputProps>`
+  ${space};
+  ${color};
+  ${borderWidth};
+  ${borderColor};
+  ${borderRadius};
+  height: 100%;
