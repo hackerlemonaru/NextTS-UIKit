@@ -4,3 +4,15 @@ import styled from 'styled-components'
 import {
   borderColor,
   BorderColorProps,
+  borderRadius,
+  BorderRadiusProps,
+  borderWidth,
+  BorderWidthProps,
+  color,
+  ColorProps,
+  space,
+  SpaceProps,
+} from 'styled-system'
+
+export type StyledInputProps = SpaceProps &
+  ColorProps &
