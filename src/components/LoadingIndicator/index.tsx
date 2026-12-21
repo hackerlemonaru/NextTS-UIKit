@@ -10,20 +10,3 @@ const LoadingIndicator: React.FC<LoaderIndicatorProps> = ({
   width,
 }) => {
   const options = {
-    animationData: LoaderJSON,
-    loop: true,
-    autoplay: true,
-    style: {
-      width,
-    },
-  }
-
-  const { View } = useLottie(options)
-  return <Box>{View}</Box>
-}
-
-export default LoadingIndicator
-
-LoadingIndicator.defaultProps = {
-  width: '50px',
-}
