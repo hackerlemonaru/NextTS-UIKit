@@ -19,3 +19,11 @@ const LoadingIndicator: React.FC<LoaderIndicatorProps> = ({
   }
 
   const { View } = useLottie(options)
+  return <Box>{View}</Box>
+}
+
+export default LoadingIndicator
+
+LoadingIndicator.defaultProps = {
+  width: '50px',
+}
