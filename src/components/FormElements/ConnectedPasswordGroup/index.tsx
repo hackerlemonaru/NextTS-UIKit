@@ -38,3 +38,10 @@ StyledInput.defaultProps = {
 
 type ConnectedPasswordGroupProps = {
   label: string
+  name: string
+}
+
+const ConnectedPasswordGroup: React.FC<ConnectedPasswordGroupProps> = ({
+  label,
+  name,
+}) => {
