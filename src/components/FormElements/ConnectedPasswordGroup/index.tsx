@@ -7,3 +7,8 @@ import {
   borderRadius,
   BorderRadiusProps,
   borderWidth,
+  BorderWidthProps,
+  color,
+  ColorProps,
+  space,
+  SpaceProps,
