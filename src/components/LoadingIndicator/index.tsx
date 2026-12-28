@@ -4,3 +4,10 @@ import * as React from 'react'
 import LoaderJSON from '../../../public/lotties/loading.json'
 
 type LoaderIndicatorProps = {
+  width?: string
+}
+const LoadingIndicator: React.FC<LoaderIndicatorProps> = ({
+  width,
+}) => {
+  const options = {
+    animationData: LoaderJSON,
