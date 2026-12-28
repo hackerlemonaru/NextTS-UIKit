@@ -24,3 +24,18 @@ export const StyledInput = styled.input<StyledInputProps>`
   ${space};
   ${color};
   ${borderWidth};
+  ${borderColor};
+  ${borderRadius};
+  height: 100%;
+`
+
+StyledInput.defaultProps = {
+  color: 'text',
+  borderWidth: 1,
+  bg: 'background',
+  borderColor: 'muted',
+}
+
+type ConnectedPasswordGroupProps = {
+  label: string
+  name: string
