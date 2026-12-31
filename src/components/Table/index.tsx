@@ -40,3 +40,9 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
                   // Apply the header cell props
                   <th {...column.getHeaderProps()}>
                     {
+                      // Render the header
+                      column.render('Header')
+                    }
+                  </th>
+                ))
+              }
