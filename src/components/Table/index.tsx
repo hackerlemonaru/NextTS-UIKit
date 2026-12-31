@@ -46,3 +46,11 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
                   </th>
                 ))
               }
+            </tr>
+          ))
+        }
+      </thead>
+      {/* Apply the table body props */}
+      <tbody {...getTableBodyProps()}>
+        {
+          // Loop over the table rows
