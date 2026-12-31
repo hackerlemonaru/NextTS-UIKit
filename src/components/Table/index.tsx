@@ -77,3 +77,8 @@ const Table: React.FC<TableProps> = ({ COLUMNS, DATA }) => {
           })
         }
       </tbody>
+    </table>
+  )
+}
+
+export default Table
