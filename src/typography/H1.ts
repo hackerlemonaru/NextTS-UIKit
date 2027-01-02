@@ -17,3 +17,5 @@ export default H1
 H1.defaultProps = {
   fontSize: 6,
   color: 'text',
+  fontWeight: 'normal',
+}
