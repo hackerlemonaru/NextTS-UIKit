@@ -7,3 +7,15 @@ const H2 = styled.h2<TextProps>`
   ${color};
   ${fontSize};
   ${textAlign};
+  flex-wrap: wrap;
+  font-family: ${(props) =>
+    props.theme.fontFamily[props.fontWeight || 'normal']};
+`
+
+export default H2
+
+H2.defaultProps = {
+  fontSize: 5,
+  color: 'text',
+  fontWeight: 'normal',
+}
