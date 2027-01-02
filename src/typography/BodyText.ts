@@ -4,3 +4,15 @@ import { TextProps } from './TextProps'
 
 const BodyText = styled.p<TextProps>`
   ${space};
+  ${color};
+  ${fontSize};
+  ${textAlign};
+  flex-wrap: wrap;
+  font-family: ${(props) =>
+    props.theme.fontFamily[props.fontWeight || 'normal']};
+`
+
+export default BodyText
+
+BodyText.defaultProps = {
+  fontSize: 1,
